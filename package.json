@@ -1,0 +1,48 @@
+{
+  "name": "browser-lora-onboarding",
+  "version": "0.1.0",
+  "description": "Teaching a browser-side LoRA fine-tuning engine to train new LLM architectures — muP (Granite), conv-hybrid (LFM2), Gated DeltaNet (Qwen3.5) — each onboarding verified by forward-parity against transformers.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "keywords": [
+    "lora",
+    "fine-tuning",
+    "llm",
+    "tensorflow-js",
+    "webgpu",
+    "browser-ml",
+    "granite",
+    "lfm2",
+    "qwen3.5",
+    "gated-deltanet",
+    "muP",
+    "on-device-training"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OWNER/browser-lora-onboarding.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OWNER/browser-lora-onboarding/issues"
+  },
+  "homepage": "https://github.com/OWNER/browser-lora-onboarding#readme",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "probe": "node toolkit/probe.ts",
+    "recipe-sweep": "node toolkit/recipe-sweep.ts",
+    "verify:lfm2": "node --experimental-transform-types lfm2-hybrid/verify-parity.ts",
+    "verify:qwen35": "node --experimental-transform-types qwen3.5-linear-attn/verify-parity.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^4.1.9"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0"
+  }
+}

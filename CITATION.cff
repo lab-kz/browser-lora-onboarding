@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "browser-lora-onboarding: teaching a browser LoRA engine to train new LLM architectures"
+abstract: >-
+  Three reproducible case studies in root-causing LoRA fine-tuning failures
+  and adding new model-architecture families (muP-parametrized dense, conv
+  hybrid, gated-linear-attention) to a browser-side training engine, plus a
+  scripted probe/recipe/parity toolkit that generalizes the method to any
+  Hugging Face model. Every architecture claim is checked with a numeric
+  forward-parity test against the reference transformers implementation.
+type: software
+authors:
+  - name: "browser-lora-onboarding contributors"
+keywords:
+  - LoRA
+  - fine-tuning
+  - large language models
+  - on-device training
+  - TensorFlow.js
+  - Granite
+  - LFM2
+  - Qwen3.5
+  - gated DeltaNet
+  - muP
+license: Apache-2.0
+version: "0.1.0"
+date-released: "2026-07-04"
